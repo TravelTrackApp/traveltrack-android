@@ -102,3 +102,7 @@ dependencies {
     // Google Places SDK for autocomplete
     implementation("com.google.android.libraries.places:places:3.3.0")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
